@@ -58,6 +58,22 @@ nav a:hover{text-decoration:underline}
 .intro{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:24px clamp(24px,5vw,90px);padding:clamp(36px,5vw,80px) 0;color:#1c1003;align-items:end}
 .intro p:first-child{font-size:clamp(24px,2.7vw,46px);line-height:1.18;font-weight:600;max-width:23em}
 
+.nums{display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;gap:24px;margin:0;padding:0 0 clamp(36px,5vw,80px);color:#1c1003}
+.nums div{display:flex;flex-direction:column-reverse}
+.nums dd{margin:0;font:400 clamp(64px,10vw,180px)/.9 "League Gothic",Impact,sans-serif;color:#fff}
+.nums dt{font-weight:600;margin-top:6px}
+
+/* View more */
+.more{margin-top:clamp(24px,3vw,48px)}
+.more summary{display:inline-block;list-style:none;cursor:pointer;background:var(--ink);color:#fff;font-weight:600;padding:16px 28px}
+.more summary::-webkit-details-marker{display:none}
+.more summary:hover{text-decoration:underline;text-underline-offset:.2em}
+.more[open] .a,.more:not([open]) .b{display:none}
+.grid{display:flex;flex-wrap:wrap;gap:clamp(24px,2.4vw,40px) var(--gap);margin-top:clamp(24px,3vw,48px)}
+.grid::after{content:"";flex:999 0 0}
+.grid figure{flex:var(--r) 1 calc(var(--r)*var(--h,300px));max-width:calc(var(--r)*var(--h,300px)*1.5);min-width:0}
+.canva{display:inline-block;margin-top:4px;font-weight:600}
+
 /* Countdown */
 .count{background:#0b6b12;color:#fff;padding-left:0;padding-right:0}
 .count .head,.count .row{margin-left:var(--side);margin-right:var(--side)}
@@ -106,6 +122,9 @@ dialog button:disabled{opacity:.35;cursor:default}
  .row:not(.keep){flex-direction:column;align-items:stretch}
  .row:not(.keep)>*{flex:none}
  .row:not(.keep)>.roll{width:62%}
+ .nums{grid-template-columns:repeat(2,1fr)}
+ .grid{--h:200px}
+ .grid figure{max-width:none;min-width:130px}
  .pair{display:flex;gap:var(--gap);align-items:flex-start}
  .ten{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
@@ -114,7 +133,7 @@ dialog button:disabled{opacity:.35;cursor:default}
 </head>
 <body>
 <header class="top">
- <nav aria-label="Main"><a href="#work" class="keep">Work</a><a href="#reports">Reports</a><a href="#women">Women in Power</a><a href="#events">Events</a><a href="#video">Video</a><a href="#contact" class="keep">Contact</a></nav>
+ <nav aria-label="Main"><a href="#work" class="keep">Work</a><a href="#reports">Reports</a><a href="#presentations">Presentations</a><a href="#women">Women in Power</a><a href="#events">Events</a><a href="#video">Video</a><a href="#contact" class="keep">Contact</a></nav>
  <h1><span>Nwachinaemere</span>Chimbunnamu</h1>
  <div class="wall">
   <a class="t" style="--r:0.800" href="work/girlchild.webp" data-set="girlchild" data-title="International Day of the Girl Child"><img src="work/s/girlchild.webp" srcset="work/s/girlchild.webp 720w, work/girlchild.webp 1200w" sizes="(max-width:760px) 50vw, 28vw" width="1200" height="1500" alt="Day of the Girl Child poster: a girl with beaded braids in black and white"></a>
@@ -124,6 +143,7 @@ dialog button:disabled{opacity:.35;cursor:default}
   <a class="t" style="--r:0.707" href="work/independence-1.webp" data-set="independence-1,independence-2,independence-3,independence-4" data-title="Independence Day"><img src="work/s/independence-1.webp" srcset="work/s/independence-1.webp 637w, work/independence-1.webp 1061w" sizes="(max-width:760px) 50vw, 28vw" width="1061" height="1500" alt="Naija at 66 Independence Day poster with a child and the Nigerian flag"></a>
  </div>
  <div class="intro"><p>I design posters, campaigns and reports, and I film and edit the stories behind them.</p><p>Based in Abuja, Nigeria. Most of this work was made for CS-SUNN, a civil society coalition on nutrition. Select any design to see it full size.</p></div>
+ <dl class="nums"><div><dt>designs</dt><dd>137</dd></div><div><dt>pages and slides</dt><dd>1,700+</dd></div><div><dt>reports and briefs</dt><dd>30+</dd></div><div><dt>presentations</dt><dd>30+</dd></div></dl>
 </header>
 <main>
 <section id="work">
@@ -138,6 +158,19 @@ dialog button:disabled{opacity:.35;cursor:default}
   <a class="t" style="--r:1.192" href="work/easter-1.webp" data-set="easter-1,easter-2" data-title="Easter"><img src="work/s/easter-1.webp" srcset="work/s/easter-1.webp 760w, work/easter-1.webp 1500w" sizes="(max-width:760px) 50vw, 50vw" width="1500" height="1258" loading="lazy" alt="He is risen: Easter card with a crown of thorns"></a>
   <a class="t" style="--r:1.192" href="work/eid.webp" data-set="eid" data-title="Eid al-Adha"><img src="work/s/eid.webp" srcset="work/s/eid.webp 760w, work/eid.webp 1500w" sizes="(max-width:760px) 50vw, 50vw" width="1500" height="1258" loading="lazy" alt="Eid al-Adha card with orange silhouettes, lanterns and green ornaments"></a>
  </div>
+ <details class="more"><summary><span class="a">View more posters</span><span class="b">Show less</span></summary><div class="grid">
+  <figure style="--r:0.707"><a class="t" style="--r:0.707" href="work/nnw-1.webp" data-set="nnw-1,nnw-2,nnw-3,nnw-4" data-title="National Nutrition Week 2025"><img src="work/s/nnw-1.webp" srcset="work/s/nnw-1.webp 637w, work/nnw-1.webp 1061w" sizes="(max-width:760px) 50vw, 28vw" width="1061" height="1500" loading="lazy" alt="National Nutrition Week 2025 campaign flyers"></a><figcaption><b>National Nutrition Week 2025</b>Campaign flyers</figcaption></figure>
+  <figure style="--r:0.707"><a class="t" style="--r:0.707" href="work/children-1.webp" data-set="children-1" data-title="Children&#x27;s Day"><img src="work/s/children-1.webp" srcset="work/s/children-1.webp 637w, work/children-1.webp 1061w" sizes="(max-width:760px) 50vw, 28vw" width="1061" height="1500" loading="lazy" alt="Children&#x27;s Day flyer"></a><figcaption><b>Children&#x27;s Day</b>Flyer</figcaption></figure>
+  <figure style="--r:0.707"><a class="t" style="--r:0.707" href="work/workers-1.webp" data-set="workers-1,workers-2" data-title="International Workers&#x27; Day"><img src="work/s/workers-1.webp" srcset="work/s/workers-1.webp 637w, work/workers-1.webp 1061w" sizes="(max-width:760px) 50vw, 28vw" width="1061" height="1500" loading="lazy" alt="International Workers&#x27; Day flyers"></a><figcaption><b>International Workers&#x27; Day</b>Flyers</figcaption></figure>
+  <figure style="--r:0.800"><a class="t" style="--r:0.800" href="work/goodfriday-1.webp" data-set="goodfriday-1,goodfriday-2" data-title="Good Friday and Easter"><img src="work/s/goodfriday-1.webp" srcset="work/s/goodfriday-1.webp 720w, work/goodfriday-1.webp 1200w" sizes="(max-width:760px) 50vw, 28vw" width="1200" height="1500" loading="lazy" alt="Good Friday and Easter social posts"></a><figcaption><b>Good Friday and Easter</b>Social posts</figcaption></figure>
+  <figure style="--r:1.000"><a class="t" style="--r:1.000" href="work/anaemia-1.webp" data-set="anaemia-1,anaemia-2,anaemia-3,anaemia-4" data-title="Anaemia awareness campaign"><img src="work/s/anaemia-1.webp" srcset="work/s/anaemia-1.webp 760w, work/anaemia-1.webp 1500w" sizes="(max-width:760px) 50vw, 28vw" width="1500" height="1500" loading="lazy" alt="Anaemia awareness campaign carousel"></a><figcaption><b>Anaemia awareness campaign</b>Carousel</figcaption></figure>
+  <figure style="--r:1.000"><a class="t" style="--r:1.000" href="work/foodday-1.webp" data-set="foodday-1" data-title="World Food Day, Nutrition Society of Nigeria"><img src="work/s/foodday-1.webp" srcset="work/s/foodday-1.webp 760w, work/foodday-1.webp 1500w" sizes="(max-width:760px) 50vw, 28vw" width="1500" height="1500" loading="lazy" alt="World Food Day, Nutrition Society of Nigeria event flyer"></a><figcaption><b>World Food Day, Nutrition Society of Nigeria</b>Event flyer</figcaption></figure>
+  <figure style="--r:1.000"><a class="t" style="--r:1.000" href="work/wbwfct-1.webp" data-set="wbwfct-1,wbwfct-2,wbwfct-3" data-title="World Breastfeeding Week, FCT"><img src="work/s/wbwfct-1.webp" srcset="work/s/wbwfct-1.webp 760w, work/wbwfct-1.webp 1500w" sizes="(max-width:760px) 50vw, 28vw" width="1500" height="1500" loading="lazy" alt="World Breastfeeding Week, FCT event flyers"></a><figcaption><b>World Breastfeeding Week, FCT</b>Event flyers</figcaption></figure>
+  <figure style="--r:1.192"><a class="t" style="--r:1.192" href="work/budget-1.webp" data-set="budget-1,budget-2,budget-3,budget-4" data-title="Youth network advocacy posts"><img src="work/s/budget-1.webp" srcset="work/s/budget-1.webp 760w, work/budget-1.webp 1500w" sizes="(max-width:760px) 50vw, 50vw" width="1500" height="1258" loading="lazy" alt="Youth network advocacy posts carousel"></a><figcaption><b>Youth network advocacy posts</b>Carousel</figcaption></figure>
+  <figure style="--r:0.707"><a class="t" style="--r:0.707" href="work/join-1.webp" data-set="join-1" data-title="Join the team"><img src="work/s/join-1.webp" srcset="work/s/join-1.webp 637w, work/join-1.webp 1061w" sizes="(max-width:760px) 50vw, 28vw" width="1061" height="1500" loading="lazy" alt="Join the team recruitment flyer"></a><figcaption><b>Join the team</b>Recruitment flyer</figcaption></figure>
+  <figure style="--r:0.705"><a class="t" style="--r:0.705" href="work/inception-1.webp" data-set="inception-1" data-title="Youth network inception meeting"><img src="work/s/inception-1.webp" srcset="work/s/inception-1.webp 635w, work/inception-1.webp 1058w" sizes="(max-width:760px) 50vw, 28vw" width="1058" height="1500" loading="lazy" alt="Youth network inception meeting event flyer"></a><figcaption><b>Youth network inception meeting</b>Event flyer</figcaption></figure>
+  <figure style="--r:1.000"><a class="t" style="--r:1.000" href="work/financing-1.webp" data-set="financing-1,financing-2,financing-3" data-title="Nutrition financing cards"><img src="work/s/financing-1.webp" srcset="work/s/financing-1.webp 760w, work/financing-1.webp 1500w" sizes="(max-width:760px) 50vw, 28vw" width="1500" height="1500" loading="lazy" alt="Nutrition financing cards social posts"></a><figcaption><b>Nutrition financing cards</b>Social posts</figcaption></figure>
+ </div></details>
 </section>
 
 <section class="count" id="countdown">
@@ -178,6 +211,43 @@ dialog button:disabled{opacity:.35;cursor:default}
   <figure style="--r:1"><a class="t" style="--r:0.707" href="work/summit-1.webp" data-set="summit-1,summit-2,summit-3,summit-4" data-title="Kaduna Nutrition Investment Summit"><img src="work/s/summit-1.webp" srcset="work/s/summit-1.webp 637w, work/summit-1.webp 1061w" sizes="(max-width:760px) 50vw, 28vw" width="1061" height="1500" loading="lazy" alt="Kaduna State Nutrition Investment Summit programme cover"></a><figcaption><b>Nutrition Investment Summit</b>Programme booklet, Kaduna State</figcaption></figure>
   <figure style="--r:1"><a class="t" style="--r:0.707" href="work/summit-2.webp" data-set="summit-1,summit-2,summit-3,summit-4" data-at="1" data-title="Kaduna Nutrition Investment Summit"><img src="work/s/summit-2.webp" srcset="work/s/summit-2.webp 637w, work/summit-2.webp 1061w" sizes="(max-width:760px) 50vw, 28vw" width="1061" height="1500" loading="lazy" alt="Orange back cover of the summit programme"></a><figcaption><b>Back cover</b>Programme booklet, Kaduna State</figcaption></figure></div>
  </div>
+ <details class="more"><summary><span class="a">View more reports</span><span class="b">Show less</span></summary><div class="grid">
+  <figure style="--r:0.707"><a class="t" style="--r:0.707" href="work/lagosreport-1.webp" data-set="lagosreport-1,lagosreport-2,lagosreport-3,lagosreport-4" data-title="Feeding the Future"><img src="work/s/lagosreport-1.webp" srcset="work/s/lagosreport-1.webp 637w, work/lagosreport-1.webp 1061w" sizes="(max-width:760px) 50vw, 28vw" width="1061" height="1500" loading="lazy" alt="Feeding the Future lagos retreat report"></a><figcaption><b>Feeding the Future</b>Lagos retreat report, 24 pages</figcaption></figure>
+  <figure style="--r:0.707"><a class="t" style="--r:0.707" href="work/costing-1.webp" data-set="costing-1,costing-2" data-title="Costing Analysis of Nutrition Interventions"><img src="work/s/costing-1.webp" srcset="work/s/costing-1.webp 637w, work/costing-1.webp 1061w" sizes="(max-width:760px) 50vw, 28vw" width="1061" height="1500" loading="lazy" alt="Costing Analysis of Nutrition Interventions report"></a><figcaption><b>Costing Analysis of Nutrition Interventions</b>Report, 60 pages</figcaption></figure>
+  <figure style="--r:0.707"><a class="t" style="--r:0.707" href="work/y1-1.webp" data-set="y1-1" data-title="PINNS 3.0 Year 1"><img src="work/s/y1-1.webp" srcset="work/s/y1-1.webp 637w, work/y1-1.webp 1061w" sizes="(max-width:760px) 50vw, 28vw" width="1061" height="1500" loading="lazy" alt="PINNS 3.0 Year 1 programme report"></a><figcaption><b>PINNS 3.0 Year 1</b>Programme report</figcaption></figure>
+  <figure style="--r:0.707"><a class="t" style="--r:0.707" href="work/y2-1.webp" data-set="y2-1" data-title="PINNS 3.0 Year 2"><img src="work/s/y2-1.webp" srcset="work/s/y2-1.webp 637w, work/y2-1.webp 1061w" sizes="(max-width:760px) 50vw, 28vw" width="1061" height="1500" loading="lazy" alt="PINNS 3.0 Year 2 programme report"></a><figcaption><b>PINNS 3.0 Year 2</b>Programme report</figcaption></figure>
+  <figure style="--r:0.707"><a class="t" style="--r:0.707" href="work/q1-1.webp" data-set="q1-1" data-title="PINNS 3.0 Q1 2026"><img src="work/s/q1-1.webp" srcset="work/s/q1-1.webp 637w, work/q1-1.webp 1061w" sizes="(max-width:760px) 50vw, 28vw" width="1061" height="1500" loading="lazy" alt="PINNS 3.0 Q1 2026 programme report"></a><figcaption><b>PINNS 3.0 Q1 2026</b>Programme report, 32 pages</figcaption></figure>
+  <figure style="--r:0.773"><a class="t" style="--r:0.773" href="work/mediakit-1.webp" data-set="mediakit-1,mediakit-2,mediakit-3" data-title="Domestic Nutrition Financing Media Kit"><img src="work/s/mediakit-1.webp" srcset="work/s/mediakit-1.webp 696w, work/mediakit-1.webp 1160w" sizes="(max-width:760px) 50vw, 28vw" width="1160" height="1500" loading="lazy" alt="Domestic Nutrition Financing Media Kit media kit"></a><figcaption><b>Domestic Nutrition Financing Media Kit</b>Media kit</figcaption></figure>
+  <figure style="--r:0.707"><a class="t" style="--r:0.707" href="work/jigawa-1.webp" data-set="jigawa-1,jigawa-2" data-title="Jigawa State policy brief"><img src="work/s/jigawa-1.webp" srcset="work/s/jigawa-1.webp 637w, work/jigawa-1.webp 1061w" sizes="(max-width:760px) 50vw, 28vw" width="1061" height="1500" loading="lazy" alt="Jigawa State policy brief policy brief"></a><figcaption><b>Jigawa State policy brief</b>Policy brief</figcaption></figure>
+  <figure style="--r:0.707"><a class="t" style="--r:0.707" href="work/bayelsa-1.webp" data-set="bayelsa-1,bayelsa-2" data-title="Bayelsa fact sheet"><img src="work/s/bayelsa-1.webp" srcset="work/s/bayelsa-1.webp 637w, work/bayelsa-1.webp 1061w" sizes="(max-width:760px) 50vw, 28vw" width="1061" height="1500" loading="lazy" alt="Bayelsa fact sheet fact sheet"></a><figcaption><b>Bayelsa fact sheet</b>Fact sheet</figcaption></figure>
+  <figure style="--r:0.800"><a class="t" style="--r:0.800" href="work/reach-1.webp" data-set="reach-1,reach-2,reach-3,reach-4" data-title="Reach, Work and Impact"><img src="work/s/reach-1.webp" srcset="work/s/reach-1.webp 720w, work/reach-1.webp 1200w" sizes="(max-width:760px) 50vw, 28vw" width="1200" height="1500" loading="lazy" alt="Reach, Work and Impact brief"></a><figcaption><b>Reach, Work and Impact</b>Brief</figcaption></figure>
+  <figure style="--r:0.800"><a class="t" style="--r:0.800" href="work/impact3-1.webp" data-set="impact3-1,impact3-2,impact3-3,impact3-4" data-title="PINNS 3.0 Impact"><img src="work/s/impact3-1.webp" srcset="work/s/impact3-1.webp 720w, work/impact3-1.webp 1200w" sizes="(max-width:760px) 50vw, 28vw" width="1200" height="1500" loading="lazy" alt="PINNS 3.0 Impact impact brief"></a><figcaption><b>PINNS 3.0 Impact</b>Impact brief</figcaption></figure>
+  <figure style="--r:0.800"><a class="t" style="--r:0.800" href="work/houses-1.webp" data-set="houses-1,houses-2,houses-3,houses-4" data-title="27 State Houses of Assembly"><img src="work/s/houses-1.webp" srcset="work/s/houses-1.webp 720w, work/houses-1.webp 1200w" sizes="(max-width:760px) 50vw, 28vw" width="1200" height="1500" loading="lazy" alt="27 State Houses of Assembly policy brief"></a><figcaption><b>27 State Houses of Assembly</b>Policy brief</figcaption></figure>
+  <figure style="--r:0.800"><a class="t" style="--r:0.800" href="work/lagospulse-1.webp" data-set="lagospulse-1,lagospulse-2,lagospulse-3,lagospulse-4" data-title="Lagos Budget Policy Pulse"><img src="work/s/lagospulse-1.webp" srcset="work/s/lagospulse-1.webp 720w, work/lagospulse-1.webp 1200w" sizes="(max-width:760px) 50vw, 28vw" width="1200" height="1500" loading="lazy" alt="Lagos Budget Policy Pulse policy brief"></a><figcaption><b>Lagos Budget Policy Pulse</b>Policy brief</figcaption></figure>
+  <figure style="--r:0.800"><a class="t" style="--r:0.800" href="work/kadunapulse-1.webp" data-set="kadunapulse-1,kadunapulse-2,kadunapulse-3" data-title="Kaduna Policy Pulse"><img src="work/s/kadunapulse-1.webp" srcset="work/s/kadunapulse-1.webp 720w, work/kadunapulse-1.webp 1200w" sizes="(max-width:760px) 50vw, 28vw" width="1200" height="1500" loading="lazy" alt="Kaduna Policy Pulse policy brief"></a><figcaption><b>Kaduna Policy Pulse</b>Policy brief</figcaption></figure>
+  <figure style="--r:0.800"><a class="t" style="--r:0.800" href="work/learning-1.webp" data-set="learning-1,learning-2,learning-3,learning-4" data-title="What CS-SUNN Learned"><img src="work/s/learning-1.webp" srcset="work/s/learning-1.webp 720w, work/learning-1.webp 1200w" sizes="(max-width:760px) 50vw, 28vw" width="1200" height="1500" loading="lazy" alt="What CS-SUNN Learned learning brief"></a><figcaption><b>What CS-SUNN Learned</b>Learning brief</figcaption></figure>
+  <figure style="--r:0.800"><a class="t" style="--r:0.800" href="work/orgfact-1.webp" data-set="orgfact-1,orgfact-2,orgfact-3,orgfact-4" data-title="CS-SUNN organisational fact sheet"><img src="work/s/orgfact-1.webp" srcset="work/s/orgfact-1.webp 720w, work/orgfact-1.webp 1200w" sizes="(max-width:760px) 50vw, 28vw" width="1200" height="1500" loading="lazy" alt="CS-SUNN organisational fact sheet fact sheet"></a><figcaption><b>CS-SUNN organisational fact sheet</b>Fact sheet</figcaption></figure>
+  <figure style="--r:0.800"><a class="t" style="--r:0.800" href="work/youth-1.webp" data-set="youth-1,youth-2,youth-3,youth-4" data-title="Youth Leaders for Nutrition"><img src="work/s/youth-1.webp" srcset="work/s/youth-1.webp 720w, work/youth-1.webp 1200w" sizes="(max-width:760px) 50vw, 28vw" width="1200" height="1500" loading="lazy" alt="Youth Leaders for Nutrition youth brief"></a><figcaption><b>Youth Leaders for Nutrition</b>Youth brief</figcaption></figure>
+  <figure style="--r:0.800"><a class="t" style="--r:0.800" href="work/movement-1.webp" data-set="movement-1,movement-2,movement-3,movement-4" data-title="Scaling Up Nutrition Movement"><img src="work/s/movement-1.webp" srcset="work/s/movement-1.webp 720w, work/movement-1.webp 1200w" sizes="(max-width:760px) 50vw, 28vw" width="1200" height="1500" loading="lazy" alt="Scaling Up Nutrition Movement movement brief"></a><figcaption><b>Scaling Up Nutrition Movement</b>Movement brief</figcaption></figure>
+ </div></details>
+</section>
+
+<section id="presentations">
+ <div class="head"><h2>Presentations</h2><p>Slide decks for advocacy, policy meetings and media training.</p></div>
+ <div class="row"><a class="t" style="--r:1.777" href="work/lagos.webp" data-set="lagos" data-title="Investing in Lagos&#x27; Future"><img src="work/s/lagos.webp" srcset="work/s/lagos.webp 760w, work/lagos.webp 1500w" sizes="(max-width:760px) 50vw, 50vw" width="1500" height="844" loading="lazy" alt="Investing in Lagos&#x27; Future presentation cover"></a><a class="t" style="--r:1.777" href="work/niger-1.webp" data-set="niger-1,niger-2,niger-3" data-title="Investing in Nutrition: Niger State"><img src="work/s/niger-1.webp" srcset="work/s/niger-1.webp 760w, work/niger-1.webp 1500w" sizes="(max-width:760px) 50vw, 50vw" width="1500" height="844" loading="lazy" alt="Investing in Nutrition: Niger State title slide"></a><a class="t" style="--r:1.777" href="work/anaemiadeck-1.webp" data-set="anaemiadeck-1,anaemiadeck-2,anaemiadeck-3,anaemiadeck-4" data-title="CS-SUNN&#x27;s Role in Addressing Anaemia"><img src="work/s/anaemiadeck-1.webp" srcset="work/s/anaemiadeck-1.webp 760w, work/anaemiadeck-1.webp 1500w" sizes="(max-width:760px) 50vw, 50vw" width="1500" height="844" loading="lazy" alt="CS-SUNN&#x27;s Role in Addressing Anaemia title slide"></a></div>
+ <div class="row"><a class="t" style="--r:1.777" href="work/nnbts-1.webp" data-set="nnbts-1,nnbts-2" data-title="National Nutrition Budget Tracking System"><img src="work/s/nnbts-1.webp" srcset="work/s/nnbts-1.webp 760w, work/nnbts-1.webp 1500w" sizes="(max-width:760px) 50vw, 50vw" width="1500" height="844" loading="lazy" alt="National Nutrition Budget Tracking System title slide"></a><a class="t" style="--r:1.777" href="work/fact-1.webp" data-set="fact-1,fact-2,fact-3,fact-4" data-title="Fact-checking in the Era of Misinformation"><img src="work/s/fact-1.webp" srcset="work/s/fact-1.webp 760w, work/fact-1.webp 1500w" sizes="(max-width:760px) 50vw, 50vw" width="1500" height="844" loading="lazy" alt="Fact-checking in the Era of Misinformation title slide"></a></div>
+ <details class="more"><summary><span class="a">View more presentations</span><span class="b">Show less</span></summary><div class="grid">
+  <figure style="--r:1.777"><a class="t" style="--r:1.777" href="work/kaduna-1.webp" data-set="kaduna-1,kaduna-2,kaduna-3" data-title="Kaduna State: Investing in Nutrition"><img src="work/s/kaduna-1.webp" srcset="work/s/kaduna-1.webp 760w, work/kaduna-1.webp 1500w" sizes="(max-width:760px) 50vw, 50vw" width="1500" height="844" loading="lazy" alt="Kaduna State: Investing in Nutrition presentation"></a><figcaption><b>Kaduna State: Investing in Nutrition</b>Presentation, 15 slides</figcaption></figure>
+  <figure style="--r:1.777"><a class="t" style="--r:1.777" href="work/bayelsadeck-1.webp" data-set="bayelsadeck-1,bayelsadeck-2,bayelsadeck-3" data-title="Securing Bayelsa&#x27;s Prosperity"><img src="work/s/bayelsadeck-1.webp" srcset="work/s/bayelsadeck-1.webp 760w, work/bayelsadeck-1.webp 1500w" sizes="(max-width:760px) 50vw, 50vw" width="1500" height="844" loading="lazy" alt="Securing Bayelsa&#x27;s Prosperity presentation"></a><figcaption><b>Securing Bayelsa&#x27;s Prosperity</b>Presentation, 17 slides</figcaption></figure>
+  <figure style="--r:1.777"><a class="t" style="--r:1.777" href="work/jigawadeck-1.webp" data-set="jigawadeck-1,jigawadeck-2,jigawadeck-3" data-title="Securing Jigawa&#x27;s Prosperity"><img src="work/s/jigawadeck-1.webp" srcset="work/s/jigawadeck-1.webp 760w, work/jigawadeck-1.webp 1500w" sizes="(max-width:760px) 50vw, 50vw" width="1500" height="844" loading="lazy" alt="Securing Jigawa&#x27;s Prosperity presentation"></a><figcaption><b>Securing Jigawa&#x27;s Prosperity</b>Presentation, 16 slides</figcaption></figure>
+  <figure style="--r:1.777"><a class="t" style="--r:1.777" href="work/n774-1.webp" data-set="n774-1,n774-2,n774-3" data-title="Nutrition 774 Strategy Workshop"><img src="work/s/n774-1.webp" srcset="work/s/n774-1.webp 760w, work/n774-1.webp 1500w" sizes="(max-width:760px) 50vw, 50vw" width="1500" height="844" loading="lazy" alt="Nutrition 774 Strategy Workshop presentation"></a><figcaption><b>Nutrition 774 Strategy Workshop</b>Presentation, 28 slides</figcaption></figure>
+  <figure style="--r:1.777"><a class="t" style="--r:1.777" href="work/zamfara-1.webp" data-set="zamfara-1,zamfara-2,zamfara-3" data-title="Investing in Nutrition: Zamfara"><img src="work/s/zamfara-1.webp" srcset="work/s/zamfara-1.webp 760w, work/zamfara-1.webp 1500w" sizes="(max-width:760px) 50vw, 50vw" width="1500" height="844" loading="lazy" alt="Investing in Nutrition: Zamfara presentation"></a><figcaption><b>Investing in Nutrition: Zamfara</b>Presentation, 12 slides</figcaption></figure>
+  <figure style="--r:1.777"><a class="t" style="--r:1.777" href="work/fct-1.webp" data-set="fct-1,fct-2,fct-3" data-title="Investing in Nutrition: FCT"><img src="work/s/fct-1.webp" srcset="work/s/fct-1.webp 760w, work/fct-1.webp 1500w" sizes="(max-width:760px) 50vw, 50vw" width="1500" height="844" loading="lazy" alt="Investing in Nutrition: FCT presentation"></a><figcaption><b>Investing in Nutrition: FCT</b>Presentation, 15 slides</figcaption></figure>
+  <figure style="--r:1.777"><a class="t" style="--r:1.777" href="work/legis-1.webp" data-set="legis-1,legis-2,legis-3,legis-4" data-title="Legislative Retreat"><img src="work/s/legis-1.webp" srcset="work/s/legis-1.webp 760w, work/legis-1.webp 1500w" sizes="(max-width:760px) 50vw, 50vw" width="1500" height="844" loading="lazy" alt="Legislative Retreat presentation"></a><figcaption><b>Legislative Retreat</b>Presentation, 28 slides</figcaption></figure>
+  <figure style="--r:1.777"><a class="t" style="--r:1.777" href="work/lgcfn-1.webp" data-set="lgcfn-1,lgcfn-2,lgcfn-3,lgcfn-4" data-title="Local Government Chairmen and Nutrition"><img src="work/s/lgcfn-1.webp" srcset="work/s/lgcfn-1.webp 760w, work/lgcfn-1.webp 1500w" sizes="(max-width:760px) 50vw, 50vw" width="1500" height="844" loading="lazy" alt="Local Government Chairmen and Nutrition presentation"></a><figcaption><b>Local Government Chairmen and Nutrition</b>Presentation, 12 slides</figcaption></figure>
+  <figure style="--r:1.777"><a class="t" style="--r:1.777" href="work/ideation-1.webp" data-set="ideation-1,ideation-2,ideation-3" data-title="Story Ideation"><img src="work/s/ideation-1.webp" srcset="work/s/ideation-1.webp 760w, work/ideation-1.webp 1500w" sizes="(max-width:760px) 50vw, 50vw" width="1500" height="844" loading="lazy" alt="Story Ideation media training"></a><figcaption><b>Story Ideation</b>Media training, 11 slides</figcaption></figure>
+  <figure style="--r:1.777"><a class="t" style="--r:1.777" href="work/mining-1.webp" data-set="mining-1,mining-2,mining-3" data-title="Community Story Mining"><img src="work/s/mining-1.webp" srcset="work/s/mining-1.webp 760w, work/mining-1.webp 1500w" sizes="(max-width:760px) 50vw, 50vw" width="1500" height="844" loading="lazy" alt="Community Story Mining media training"></a><figcaption><b>Community Story Mining</b>Media training, 21 slides</figcaption></figure>
+ </div></details>
 </section>
 
 <section class="women" id="women">
@@ -200,13 +270,23 @@ dialog button:disabled{opacity:.35;cursor:default}
  <div class="row"><a class="t" style="--r:2.000" href="work/banner-6.webp" data-set="banner-6" data-title="Pre-budget meeting on nutrition funding"><img src="work/s/banner-6.webp" srcset="work/s/banner-6.webp 760w, work/banner-6.webp 1500w" sizes="(max-width:760px) 50vw, 50vw" width="1500" height="750" loading="lazy" alt="Pre-budget meeting on nutrition funding banner"></a><a class="t" style="--r:2.000" href="work/banner-7.webp" data-set="banner-7" data-title="Strategic Policy Discourse"><img src="work/s/banner-7.webp" srcset="work/s/banner-7.webp 760w, work/banner-7.webp 1500w" sizes="(max-width:760px) 50vw, 50vw" width="1500" height="750" loading="lazy" alt="Improved Nutrition policy discourse banner"></a></div>
  <div class="row"><a class="t" style="--r:2.000" href="work/banner-1.webp" data-set="banner-1" data-title="Media as catalysts for an anaemia-free Nigeria"><img src="work/s/banner-1.webp" srcset="work/s/banner-1.webp 760w, work/banner-1.webp 1500w" sizes="(max-width:760px) 50vw, 50vw" width="1500" height="750" loading="lazy" alt="Three-day media training banner with a smiling pregnant woman"></a><a class="t" style="--r:2.000" href="work/banner-3.webp" data-set="banner-3" data-title="Bi-annual press briefing"><img src="work/s/banner-3.webp" srcset="work/s/banner-3.webp 760w, work/banner-3.webp 1500w" sizes="(max-width:760px) 50vw, 50vw" width="1500" height="750" loading="lazy" alt="Press briefing on the anaemia situation in Nigeria"></a></div>
  <div class="row"><div class="roll" style="flex:.433 1 0"><a class="t" style="--r:0.433" href="work/bauchi.webp" data-set="bauchi" data-title="CS-SUNN Bauchi roll-up"><img src="work/s/bauchi.webp" srcset="work/s/bauchi.webp 390w, work/bauchi.webp 650w" sizes="(max-width:760px) 50vw, 28vw" width="650" height="1500" loading="lazy" alt="Roll-up banner for the Bauchi chapter"></a></div><div style="flex:1 1 0;min-width:0"><div class="row"><a class="t" style="--r:2.006" href="work/press.webp" data-set="press" data-title="National press briefing"><img src="work/s/press.webp" srcset="work/s/press.webp 760w, work/press.webp 951w" sizes="(max-width:760px) 50vw, 50vw" width="951" height="474" loading="lazy" alt="National press briefing banner, December 2026"></a></div><div class="row"><a class="t" style="--r:2.000" href="work/banner-5.webp" data-set="banner-5" data-title="Media roundtable"><img src="work/s/banner-5.webp" srcset="work/s/banner-5.webp 760w, work/banner-5.webp 1500w" sizes="(max-width:760px) 50vw, 50vw" width="1500" height="750" loading="lazy" alt="A media roundtable banner with film strips of food and nurses"></a></div></div></div>
+ <details class="more"><summary><span class="a">View more banners</span><span class="b">Show less</span></summary><div class="grid">
+  <figure style="--r:1.500"><a class="t" style="--r:1.500" href="work/wipc-1.webp" data-set="wipc-1" data-title="Women in Power Conference backdrop"><img src="work/s/wipc-1.webp" srcset="work/s/wipc-1.webp 760w, work/wipc-1.webp 1500w" sizes="(max-width:760px) 50vw, 50vw" width="1500" height="1000" loading="lazy" alt="Women in Power Conference backdrop backdrop"></a><figcaption><b>Women in Power Conference backdrop</b>Backdrop</figcaption></figure>
+  <figure style="--r:2.000"><a class="t" style="--r:2.000" href="work/summitb-1.webp" data-set="summitb-1,summitb-2,summitb-3" data-title="Nutrition Investment Summit banners"><img src="work/s/summitb-1.webp" srcset="work/s/summitb-1.webp 760w, work/summitb-1.webp 1500w" sizes="(max-width:760px) 50vw, 50vw" width="1500" height="750" loading="lazy" alt="Nutrition Investment Summit banners backdrops"></a><figcaption><b>Nutrition Investment Summit banners</b>Backdrops</figcaption></figure>
+  <figure style="--r:2.000"><a class="t" style="--r:2.000" href="work/nspan-1.webp" data-set="nspan-1" data-title="NSPAN Annual General Meeting"><img src="work/s/nspan-1.webp" srcset="work/s/nspan-1.webp 760w, work/nspan-1.webp 1500w" sizes="(max-width:760px) 50vw, 50vw" width="1500" height="750" loading="lazy" alt="NSPAN Annual General Meeting banner"></a><figcaption><b>NSPAN Annual General Meeting</b>Banner</figcaption></figure>
+  <figure style="--r:2.000"><a class="t" style="--r:2.000" href="work/agm-1.webp" data-set="agm-1" data-title="CS-SUNN Annual General Meeting"><img src="work/s/agm-1.webp" srcset="work/s/agm-1.webp 760w, work/agm-1.webp 1500w" sizes="(max-width:760px) 50vw, 50vw" width="1500" height="750" loading="lazy" alt="CS-SUNN Annual General Meeting banner"></a><figcaption><b>CS-SUNN Annual General Meeting</b>Banner</figcaption></figure>
+  <figure style="--r:2.000"><a class="t" style="--r:2.000" href="work/policy-1.webp" data-set="policy-1,policy-2" data-title="Strategic Policy Discourse, Uyo"><img src="work/s/policy-1.webp" srcset="work/s/policy-1.webp 760w, work/policy-1.webp 1500w" sizes="(max-width:760px) 50vw, 50vw" width="1500" height="750" loading="lazy" alt="Strategic Policy Discourse, Uyo backdrop"></a><figcaption><b>Strategic Policy Discourse, Uyo</b>Backdrop</figcaption></figure>
+  <figure style="--r:2.000"><a class="t" style="--r:2.000" href="work/wipcs-1.webp" data-set="wipcs-1,wipcs-2" data-title="Women in Power state banners"><img src="work/s/wipcs-1.webp" srcset="work/s/wipcs-1.webp 760w, work/wipcs-1.webp 1500w" sizes="(max-width:760px) 50vw, 50vw" width="1500" height="750" loading="lazy" alt="Women in Power state banners banners"></a><figcaption><b>Women in Power state banners</b>Banners</figcaption></figure>
+  <figure style="--r:0.475"><a class="t" style="--r:0.475" href="work/rollup-1.webp" data-set="rollup-1" data-title="CS-SUNN roll-up"><img src="work/s/rollup-1.webp" srcset="work/s/rollup-1.webp 427w, work/rollup-1.webp 712w" sizes="(max-width:760px) 50vw, 28vw" width="712" height="1500" loading="lazy" alt="CS-SUNN roll-up roll-up banner"></a><figcaption><b>CS-SUNN roll-up</b>Roll-up banner</figcaption></figure>
+  <figure style="--r:0.375"><a class="t" style="--r:0.375" href="work/tombrown-1.webp" data-set="tombrown-1" data-title="Tom Brown stakeholders roll-up"><img src="work/s/tombrown-1.webp" srcset="work/s/tombrown-1.webp 338w, work/tombrown-1.webp 563w" sizes="(max-width:760px) 50vw, 28vw" width="563" height="1500" loading="lazy" alt="Tom Brown stakeholders roll-up roll-up banner"></a><figcaption><b>Tom Brown stakeholders roll-up</b>Roll-up banner</figcaption></figure>
+ </div></details>
 </section>
 
 <section class="brand" id="identity" style="background:#f3a45f">
- <div class="head"><h2>Logos, shirts and shows</h2><p>Show branding, clothing, covers and presentation design.</p></div>
+ <div class="head"><h2>Logos, shirts and shows</h2><p>Logos, show branding, clothing and covers.</p></div>
  <div class="row"><a class="t" style="--r:1.777" href="work/nutrigist-1.webp" data-set="nutrigist-1,nutrigist-2,nutrigist-3" data-title="NutriGist"><img src="work/s/nutrigist-1.webp" srcset="work/s/nutrigist-1.webp 760w, work/nutrigist-1.webp 1500w" sizes="(max-width:760px) 50vw, 50vw" width="1500" height="844" loading="lazy" alt="NutriGist show logo with corn, banana and strawberry in the letters"></a><a class="t" style="--r:1.000" href="work/beats.webp" data-set="beats" data-title="Beats by Mo"><img src="work/s/beats.webp" srcset="work/s/beats.webp 760w, work/beats.webp 1500w" sizes="(max-width:760px) 50vw, 28vw" width="1500" height="1500" loading="lazy" alt="Beats by Mo logo in pink and brown"></a></div>
  <div class="row"><div class="pair"><a class="t" style="--r:0.707" href="work/shirts-1.webp" data-set="shirts-1,shirts-2,shirts-3" data-title="CS-SUNN clothing"><img src="work/s/shirts-1.webp" srcset="work/s/shirts-1.webp 637w, work/shirts-1.webp 1061w" sizes="(max-width:760px) 50vw, 28vw" width="1061" height="1500" loading="lazy" alt="Polo and T-shirt designs"></a><a class="t" style="--r:1.001" href="work/shirts-2.webp" data-set="shirts-1,shirts-2,shirts-3" data-at="1" data-title="CS-SUNN clothing"><img src="work/s/shirts-2.webp" srcset="work/s/shirts-2.webp 760w, work/shirts-2.webp 1061w" sizes="(max-width:760px) 50vw, 28vw" width="1061" height="1060" loading="lazy" alt="Varsity jacket mockups in black and white"></a></div><div style="flex:.888 1 0;min-width:0"><div class="row"><a class="t" style="--r:1.777" href="work/highlights.webp" data-set="highlights" data-title="Capacity building highlights"><img src="work/s/highlights.webp" srcset="work/s/highlights.webp 760w, work/highlights.webp 1500w" sizes="(max-width:760px) 50vw, 50vw" width="1500" height="844" loading="lazy" alt="Youth network highlights cover on torn paper"></a></div><div class="row"><a class="t" style="--r:1.777" href="work/tlamp.webp" data-set="tlamp" data-title="T-LAMP proof of concept"><img src="work/s/tlamp.webp" srcset="work/s/tlamp.webp 760w, work/tlamp.webp 1500w" sizes="(max-width:760px) 50vw, 50vw" width="1500" height="844" loading="lazy" alt="T-LAMP report cover with a laptop"></a></div></div></div>
- <div class="row"><a class="t" style="--r:1.777" href="work/aspire.webp" data-set="aspire" data-title="ASPIRE Nasarawa Hub"><img src="work/s/aspire.webp" srcset="work/s/aspire.webp 760w, work/aspire.webp 1500w" sizes="(max-width:760px) 50vw, 50vw" width="1500" height="844" loading="lazy" alt="ASPIRE Nasarawa Hub presentation cover"></a><a class="t" style="--r:1.777" href="work/lagos.webp" data-set="lagos" data-title="Investing in Lagos&#x27; Future"><img src="work/s/lagos.webp" srcset="work/s/lagos.webp 760w, work/lagos.webp 1500w" sizes="(max-width:760px) 50vw, 50vw" width="1500" height="844" loading="lazy" alt="Investing in Lagos&#x27; Future presentation cover"></a></div>
+ <div class="row"><a class="t" style="--r:1.904" href="work/lens-1.webp" data-set="lens-1,lens-2,lens-3" data-title="Impact Lens logo"><img src="work/s/lens-1.webp" srcset="work/s/lens-1.webp 760w, work/lens-1.webp 1500w" sizes="(max-width:760px) 50vw, 50vw" width="1500" height="788" loading="lazy" alt="Impact Lens logo"></a><a class="t" style="--r:1.904" href="work/decoded-1.webp" data-set="decoded-1" data-title="Decoded logo"><img src="work/s/decoded-1.webp" srcset="work/s/decoded-1.webp 760w, work/decoded-1.webp 1500w" sizes="(max-width:760px) 50vw, 50vw" width="1500" height="788" loading="lazy" alt="Decoded logo"></a></div>
 </section>
 
 <section id="video">
@@ -233,11 +313,101 @@ dialog button:disabled{opacity:.35;cursor:default}
  <div class="bar" id="steps"><button id="prev">Previous</button><span id="n" aria-live="polite" style="margin:auto"></span><button id="next">Next</button></div>
 </dialog>
 <script>
-/* To add an "Open in Canva" button to a project: in Canva choose Share > Public view link,
-   then paste it here next to the project's title, for example
-   "World Food Day": "https://www.canva.com/design/..." */
+/* CANVA LINKS
+   In Canva: open the design, Share > Public view link > Create, then copy it.
+   Paste it between the quotes next to the design below. A "View on Canva" link
+   then appears by itself. Designs left empty show no link, so nothing breaks. */
 const CANVA = {
+  "International Day of the Girl Child": "",
+  "Hello December": "",
+  "CS-SUNN 2025 Annual Report": "",
+  "World Food Day": "",
+  "Independence Day": "",
+  "International Men's Day": "",
+  "International Women's Day 2026": "",
+  "Season's greetings": "",
+  "Everyone has a role to play": "",
+  "Easter": "",
+  "Eid al-Adha": "",
+  "National Nutrition Week 2025": "",
+  "Children's Day": "",
+  "International Workers' Day": "",
+  "Good Friday and Easter": "",
+  "Anaemia awareness campaign": "",
+  "World Food Day, Nutrition Society of Nigeria": "",
+  "World Breastfeeding Week, FCT": "",
+  "Youth network advocacy posts": "",
+  "Join the team": "",
+  "Youth network inception meeting": "",
+  "Nutrition financing cards": "",
+  "World Breastfeeding Week 2026": "",
+  "Turning Commitments into Legislation": "",
+  "Kaduna Nutrition Investment Summit": "",
+  "Feeding the Future": "",
+  "Costing Analysis of Nutrition Interventions": "",
+  "PINNS 3.0 Year 1": "",
+  "PINNS 3.0 Year 2": "",
+  "PINNS 3.0 Q1 2026": "",
+  "Domestic Nutrition Financing Media Kit": "",
+  "Jigawa State policy brief": "",
+  "Bayelsa fact sheet": "",
+  "Reach, Work and Impact": "",
+  "PINNS 3.0 Impact": "",
+  "27 State Houses of Assembly": "",
+  "Lagos Budget Policy Pulse": "",
+  "Kaduna Policy Pulse": "",
+  "What CS-SUNN Learned": "",
+  "CS-SUNN organisational fact sheet": "",
+  "Youth Leaders for Nutrition": "",
+  "Scaling Up Nutrition Movement": "",
+  "Investing in Lagos' Future": "",
+  "Investing in Nutrition: Niger State": "",
+  "CS-SUNN's Role in Addressing Anaemia": "",
+  "National Nutrition Budget Tracking System": "",
+  "Fact-checking in the Era of Misinformation": "",
+  "Kaduna State: Investing in Nutrition": "",
+  "Securing Bayelsa's Prosperity": "",
+  "Securing Jigawa's Prosperity": "",
+  "Nutrition 774 Strategy Workshop": "",
+  "Investing in Nutrition: Zamfara": "",
+  "Investing in Nutrition: FCT": "",
+  "Legislative Retreat": "",
+  "Local Government Chairmen and Nutrition": "",
+  "Story Ideation": "",
+  "Community Story Mining": "",
+  "Women in Power": "",
+  "Women in Power Conference 2026": "",
+  "Empowering Women and Girls": "",
+  "Pre-budget meeting on nutrition funding": "",
+  "Strategic Policy Discourse": "",
+  "Media as catalysts for an anaemia-free Nigeria": "",
+  "Bi-annual press briefing": "",
+  "CS-SUNN Bauchi roll-up": "",
+  "National press briefing": "",
+  "Media roundtable": "",
+  "Women in Power Conference backdrop": "",
+  "Nutrition Investment Summit banners": "",
+  "NSPAN Annual General Meeting": "",
+  "CS-SUNN Annual General Meeting": "",
+  "Strategic Policy Discourse, Uyo": "",
+  "Women in Power state banners": "",
+  "CS-SUNN roll-up": "",
+  "Tom Brown stakeholders roll-up": "",
+  "NutriGist": "",
+  "Beats by Mo": "",
+  "CS-SUNN clothing": "",
+  "Capacity building highlights": "",
+  "T-LAMP proof of concept": "",
+  "Impact Lens logo": "",
+  "Decoded logo": "",
+  "Ten days to World Breastfeeding Week": ""
 };
+document.querySelectorAll('.grid .t').forEach(t => {
+  const link = CANVA[t.dataset.title]; if (!link) return;
+  const a = document.createElement('a');
+  a.className = 'canva'; a.href = link; a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'View on Canva';
+  t.parentNode.querySelector('figcaption').append(document.createElement('br'), a);
+});
 const $ = id => document.getElementById(id), view = $('view');
 let set = [], at = 0, alt = '';
 function show(i){
